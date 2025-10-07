@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'extfont';
+    src: url('Norse-Bold.otf');
+}
+body {
+    display: flex;
+    
+    
+}
+
+.odin {
+    display: flex;
+    
+    background-color: rgba(0,0,0,0.2);
+    color: whitesmoke;
+    height: fit-content;
+    margin-top: 2rem;
+    font-family: 'extfont','sans-serif';
+    font-weight: 900;
+    font-size: larger;
+    height: 20vh;
+    width: 50vh;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+
+
+img{
+    max-width: 10vh;
+    max-height: 10vh;
+}
+.top{
+    display: flex;
+    gap: .75rem;
+}
+.panel{
+    display: flex;
+    background-image: url('panel.jpg');
+    width: 50vh;
+    height: 100vh;
+    background-position: center center;
+    background-size: cover;
+}
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.top{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    font-size: larger;
+    font-weight: bold;
+    text-align: justify;
+    width: 80vh;
+    padding: 40px;
+}
+
+.middle {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.formgroup{
+    flex: auto;
+    min-width: 250px;
+    gap: 1.5rem;
+}
+
+.formgroup label {
+    display: block;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    color: #666;
+    letter-spacing: 0.5px;
+}
+
+.formgroup input {
+    width: 80%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.formgroup input:focus {
+    outline: none;
+    border-color: #0066cc;
+}
+
+.formgroup.password input:focus {
+    border-color: #e74c3c;
+}
+
+.subbutton{
+    margin-top: 1.5rem;
+    margin-left: 1.5rem;
+}
+
+#submit {
+    background-color: #596D48;
+    border: none;
+    padding: .75rem 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+a:link{
+    
+    color: #596D48;
+}
